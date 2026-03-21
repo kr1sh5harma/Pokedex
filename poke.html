@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="poke.css">
+<title>Pokédex</title>
+</head>
+<body>
+
+<header>
+  <div class="logo-mark">
+    <div class="pokeball-icon"></div>
+  </div>
+  <h1>Pokédex</h1>
+  <p class="subtitle">Card Generator</p>
+</header>
+
+<div class="controls-wrapper">
+  <div class="input-group">
+    <label>Count</label>
+    <input type="number" id="count" min="1" max="150" value="9">
+  </div>
+  <button class="btn" onclick="fetchPokemon()">Generate</button>
+  <button class="btn-ghost" onclick="randomFetch()">✦ Random</button>
+</div>
+
+<div id="container">
+  <div class="loading-state" id="placeholder">
+    <div class="pokeball-loader"></div>
+    <div class="loading-text">Waiting for command...</div>
+  </div>
+</div>
+
+<script src="poke.js"></script>
+</body>
+</html>
